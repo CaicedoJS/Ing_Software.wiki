@@ -1,6 +1,7 @@
 ##### Planeación
-* Firma de contrato
-* Firma de Acta de Inicio
+* [Contrato](Ver Contrato)
+* [Acta de Inicio](Ver Acta de Inicio)
+----
 ##### Análisis
 ##### Diseño
 ##### Construcción
