@@ -1,0 +1,2 @@
+El día 30 de Agosto se genera el cronograma para la implementación del desarrollo, este se encuentra sujeto a cambios para la  especificación de actividades 
+[Cronograma Aplicación](https://github.com/CaicedoJS/Ing_Software/blob/main/Cronograma%20Biblioteca.png)
