@@ -1,0 +1,1 @@
+Se reunen las partes y se realiza la firma del acta de inicio el día 26 de Agosto de 2022
