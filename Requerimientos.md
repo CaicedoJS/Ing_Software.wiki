@@ -12,7 +12,7 @@
 
 | **#** | **Descripción** | **Responsable** | **Verificado** |
 | :---: | :--- | :---: | :---: |
-| 1 | | | |
+| 1 | El usuario contará con una interfaz gráfica de inicio se sesión, una vez iniciada la sesión podrá seleccionar del catalogo de libros o articulos | | |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |
