@@ -12,7 +12,7 @@
 
 | **#** | **Descripción** | **Responsable** | **Verificado** |
 | :---: | :--- | :---: | :---: |
-| 1 | El usuario contará con una interfaz gráfica de inicio se sesión, una vez iniciada la sesión podrá seleccionar del catalogo de libros o articulos | | |
+| 1 | El usuario contará con una interfaz gráfica de inicio se sesión, una vez iniciada la sesión podrá seleccionar del catalogo de libros o articulos los elementos a separar o retirar, siempre y cuando haya disponibilidad de los mismos |  Usuario | |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |
