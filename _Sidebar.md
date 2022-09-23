@@ -1,3 +1,3 @@
 | Código | Nombre | Prioridad |
 |---|---|---|
-|[Contrato] [Contrato]| Documento | Prueba |
+|[Contrato] (https://github.com/CaicedoJS/Ing_Software/wiki/Contrato)| Documento | Prueba |
