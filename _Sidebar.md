@@ -1,3 +1,3 @@
 | Código | Nombre | Prioridad |
 |---|---|---|
-|[Contrato] (Contrato)| Documento | Prueba |
+|[Contrato] [Contrato]| Documento | Prueba |
