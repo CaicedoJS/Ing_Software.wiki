@@ -13,7 +13,7 @@
 | Postcondiciones| N/A|
 | Mockup||
 
-##Flujo
+## Flujo
 
 |Actor|Sistema|
 |---|---|
@@ -23,7 +23,7 @@
 | | 5. Validar que la contraseña 
 | | 5. Generar mensaje de Inicio de Sesion | 
 
-##Excepciones 
+## Excepciones 
 
 | ID | Solución |
 |---|---|
