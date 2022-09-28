@@ -1,14 +1,13 @@
-# Iniciar Sesión
-## Identificación
+# Crear Usuarios
 | Campo| Información|
 |---|---|
 | Autor| Sebastian Caicedo - 27/09/2022|
-| Nombre| Iniciar_sesión|
-| Descripción| Iniciar sesión con los datos de nombre de usuario y contraseña|
-| Datos Entrada| Usuario, Contraseña|
+| Nombre| Crear Usuarios|
+| Descripción| Crear usuarios en el sistema|
+| Datos Entrada| Cédula, Usuario, Contraseña|
 | Datos Salida | N/A|
-| Actor | Usuario|
-| Requerimiento base| RQ01|
+| Actor | Administrador |
+| Requerimiento base| RQ02|
 | Precondiciones | N/A|
 | Postcondiciones| N/A|
 | Mockup||
@@ -17,19 +16,17 @@
 
 |Actor|Sistema|
 |---|---|
-| 1. Registrar los datos de acceso | |
-| 2. Hacer click en el boton "Iniciar Sesion"| 3. Validar que los datos  no estén vacios |
-| | 4. Validar que el usuario se encuentre registrado |
-| | 5. Validar que la contraseña coincida con la almacenad |
-| | 6. Generar mensaje de Inicio de Sesion | 
+| 1. Ingresar los datos de acceso | |
+| 2. Hacer click en el boton "Crear"| 3. Validar que los datos ingresados no estén vacios |
+| 4. Validar que los datos ingresados no se encuentren registrados en la tabla||
+| | 4. Generar mensaje de Inicio de Sesion |
 
 ## Excepciones 
 
 | ID | Solución |
 |---|---|
-| 3. Los datos son vacios | 3.1 No valida usuarios|
-||3.2 Mensaje en pantalla "Ingrese los datos de usuario o contraseña |
-||3.3 Volver a la ventana de Inicio de Sesion|
+| 3. Los datos son vacios | 3.1 Mensaje en pantalla "Ingrese todos los datos del usuario (Cedula, Usuario, Contraseña)|
+||3.2 Volver a la ventana de Crear Usuarios|
 | 4. Usuario está registrado | 4.1 Valida Usuario |
 ||4.2 Mensaje en pantalla "El usuario no se encuentra registrado|
 ||4.3 Volver a la ventana de Inicio de Sesion|
