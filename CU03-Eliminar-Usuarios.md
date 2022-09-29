@@ -4,7 +4,7 @@
 | Autor| Sebastian Caicedo - 27/09/2022|
 | Nombre| Eliminar Usuarios|
 | Descripción| Eliminar usuarios en el sistema|
-| Datos Entrada| Cédula, Usuario, Contraseña|
+| Datos Entrada| Cédula|
 | Datos Salida | N/A|
 | Actor | Administrador |
 | Requerimiento base| RQ02|
