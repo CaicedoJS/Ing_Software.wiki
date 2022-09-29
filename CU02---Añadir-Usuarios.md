@@ -19,7 +19,8 @@
 | 1. Ingresar los datos de acceso | |
 | 2. Hacer click en el boton "Crear"| 3. Validar que los datos ingresados no estén vacios |
 | |4. Validar que la cedula del usuario no se encuentre registrada en el sistema|
-| |5. Generar mensaje de Inicio de Sesion |
+| |5. Generar mensaje de "Usuario Creado" |
+| |6. Cargar listado de usuarios en el sistema|
 
 ## Excepciones 
 
