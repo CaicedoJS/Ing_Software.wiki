@@ -34,5 +34,5 @@
 ||4.2 Mensaje en pantalla "El usuario no se encuentra registrado|
 ||4.3 Volver a la ventana de Inicio de Sesion|
 | 5. Validar contraseña | 5.1 Valida Contraseña|
-||5.2 Mensaje en pantalla "La contraseña es incorrecta|
+||5.2 Mensaje en pantalla "La contraseña es incorrecta"|
 ||5.3 Volver a la ventana de Inicio de Sesion|
