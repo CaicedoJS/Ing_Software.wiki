@@ -29,7 +29,3 @@
 ||3.2 Volver a la ventana de Crear Usuarios|
 | 4. La cedula está registrado | 4.1 Mensaje en pantalla "La cédula ingresada ya se encuentra registrada" |
 ||4.2 Volver a la ventana de "Inicio de Sesion"|
-||5. La contraseña no es valida | 5.1 Valida Contraseña|
-||5.2 Mensaje en pantalla "La contraseña es incorrecta|
-||5.3 Volver a la ventana de Inicio de Sesion|
-
