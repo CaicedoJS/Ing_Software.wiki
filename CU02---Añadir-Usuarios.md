@@ -29,4 +29,4 @@
 | 3. Los campos están vacios | 3.1 Mensaje en pantalla "Ingrese todos los datos del usuario (Cedula, Usuario, Contraseña)|
 ||3.2 Volver a la ventana de Crear Usuarios|
 | 4. La cedula está registrado | 4.1 Mensaje en pantalla "La cédula ingresada ya se encuentra registrada" |
-||4.2 Volver a la ventana de "Inicio de Sesion"|
+||4.2 Volver a la ventana de "Añadir Usuarios"|
