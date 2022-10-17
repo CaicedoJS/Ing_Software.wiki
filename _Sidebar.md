@@ -7,5 +7,5 @@
 * [Cronograma](https://github.com/CaicedoJS/Ing_Software/wiki/Cronograma)
 ***
 ## Análisis 
-*[Requerimientos](https://github.com/CaicedoJS/Ing_Software/wiki/Requerimientos)
-*[Casos de Uso](https://github.com/CaicedoJS/Ing_Software/wiki/CU01-Iniciar-Sesi%C3%B3n)
+* [Requerimientos](https://github.com/CaicedoJS/Ing_Software/wiki/Requerimientos)
+* [[Casos de Uso]](https://github.com/CaicedoJS/Ing_Software/wiki/CU01-Iniciar-Sesi%C3%B3n)
