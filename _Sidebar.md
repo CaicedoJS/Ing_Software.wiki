@@ -18,3 +18,9 @@
   - [_Caso de Uso #7_](https://github.com/CaicedoJS/Ing_Software/wiki/CU07---Eliminar-categoria)
 * [Diagrama de Conceptos](https://github.com/CaicedoJS/Ing_Software/wiki/Diagrama-de-Conceptos)
 * **Diagramas de Clase**
+***
+## Diseño
+***
+## Construcción
+***
+## Pruebas
