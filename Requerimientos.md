@@ -19,6 +19,3 @@
 | 5 | El usuario podrá ampliar hasta tres veces la fecha de prestamo de un elemento adquirido | Usuario | |
 | 6 | El usuario podrá solicitar máximo tres veces la fecha de prestamo de un elemento adquirido | Usuario | |
 | 7 | El administrador deberá autorizar el prestamo de un libro y deberá garantizar la devolución del mismo |Administrador | |
-| 8 | | | |
-| 9 | | | |
-| 10 | | | |
