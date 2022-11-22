@@ -21,6 +21,7 @@
 ***
 ## Diseño
 ***
+[Diagrama de Conceptos] 
 ## Construcción
 ***
 ## Pruebas
